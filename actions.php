@@ -1,6 +1,5 @@
 <?php
 if (!isset($db)) { http_response_code(403); exit; }
-// Semua perubahan data hanya melalui POST dan pemeriksaan CSRF.
 if ($_SERVER['REQUEST_METHOD']!=='POST') return;
 csrf();
 $action=post('action');
@@ -37,7 +36,6 @@ try {
             requireRole('guest','customer'); $back='checkout'; $name=role()==='customer'?user()['name']:post('name');
             if (!$name || strlen($name)>100) throw new RuntimeException('Masukkan nama pemesan yang valid.');
             $db->beginTransaction();
-            // Mengunci daftar kasir agar alokasi pesanan dilakukan bergantian secara konsisten.
             $cashiers=$db->query("SELECT id FROM users WHERE role='cashier' ORDER BY id FOR UPDATE")->fetchAll();
             if (!$cashiers) throw new RuntimeException('Belum ada kasir yang tersedia.');
             $d=cartData($db); if (!$d['items']) throw new RuntimeException('Keranjang masih kosong.');
