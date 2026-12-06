@@ -61,18 +61,3 @@ Customer membuka katalog → menambahkan produk ke keranjang → checkout → se
 4. Sebagai kasir, ubah order milik sendiri menjadi Diproses lalu Selesai. Pastikan owner melihat status terbaru dan grafik pendapatan.
 5. Masuk owner. Tambahkan produk, unggah gambar valid, edit harga, nonaktifkan. Pastikan produk tampil/hilang sesuai status. Unduh Excel, buka di Microsoft Excel atau aplikasi spreadsheet.
 6. Uji email duplikat, password salah, file bukan gambar, keranjang kosong, dan akses dashboard tanpa login.
-
-## Upload GitHub (public)
-
-Buat repository baru bernama `kopipiro` dengan visibility Public; jangan centang pembuatan README jika memakai perintah di bawah. Buka terminal di folder proyek:
-
-```bash
-git init
-git add .
-git commit -m "Initial Kopipiro case study project"
-git branch -M main
-git remote add origin https://github.com/USERNAME/kopipiro.git
-git push -u origin main
-```
-
-Ganti `USERNAME` dengan username GitHub sendiri. Jika Git belum terpasang, install Git for Windows atau unggah file lewat GitHub → Add file → Upload files. Kirim URL `https://github.com/USERNAME/kopipiro` ke Classroom ITS, bukan URL localhost. Jangan unggah kredensial database nyata.
