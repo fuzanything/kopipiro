@@ -2,14 +2,6 @@
 
 Aplikasi web pemesanan coffee shop untuk tugas individual Week 9–10. Dibuat menggunakan PHP native, MySQL/MariaDB, HTML dan CSS responsif, tanpa framework atau Composer.
 
-## Cara menjalankan (Windows/XAMPP)
-
-1. Install XAMPP dengan PHP 8.1+ jika belum ada. Ekstrak folder `kopipiro` ke `C:\xampp\htdocs\kopipiro` (atau folder htdocs instalasi Anda).
-2. Buka XAMPP Control Panel, klik Start pada Apache dan MySQL.
-3. Buka `http://localhost/phpmyadmin`, pilih tab Import, pilih `database.sql` di folder proyek, klik Import/Go. File ini membuat database `kopipiro` beserta tabel dan data contoh.
-4. Buka `http://localhost/kopipiro/`. Jika menggunakan port Apache lain, sesuaikan URL.
-5. Bila pengaturan MySQL berbeda, ubah `config.php`. Folder `uploads` harus dapat ditulis oleh PHP. Jika tidak ada setelah clone, buat folder tersebut.
-
 ## Akun demo (lokal saja)
 
 Password semua akun: `Kopi12345!`
