@@ -1,5 +1,4 @@
 <?php
-// XLSX tanpa Composer: paket ZIP tanpa kompresi dengan XML OpenXML.
 require __DIR__.'/bootstrap.php';
 requireRole('owner');
 function xml(string $s): string { return htmlspecialchars(preg_replace('/[^\x09\x0A\x0D\x20-\x{D7FF}\x{E000}-\x{FFFD}\x{10000}-\x{10FFFF}]/u','',$s)??'',ENT_XML1|ENT_QUOTES,'UTF-8'); }
